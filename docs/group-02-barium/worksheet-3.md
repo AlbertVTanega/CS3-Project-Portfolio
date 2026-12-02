@@ -22,9 +22,9 @@ Your diagram should include:
 #### A. Explain Your Classes
 
 | Class | What does it represent? | Why is it needed? |
-|---|---|---|
-|  |  |  |
-|  |  |  |
+|Teacher|Represents the class adviser or supervising instructor for the classroom section.|Needed so the adviser can monitor overall cleaning completion, review records and ratings, and add remarks or approvals.|
+|Student|Represents a general student in the class, serving as the parent/base class for Cleaner and Leader. |Avoids duplicating common attributes (name, section, status) and behavior (updateStatus()) across different student roles|
+|Cleaner|Represents a regular student assigned to perform daily cleaning tasks and evaluate their own work|Needed to model standard students who complete chores, update their status, and submit self-ratings (rateSelf()).|
 |  |  |  |
 
 #### B. Explain Your Relationships
