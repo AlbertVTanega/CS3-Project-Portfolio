@@ -37,4 +37,4 @@ Your diagram should include:
 
 #### C. Overall Design Explanation
 
-Explain briefly how your classes work together in your proposed system.
+In the Cleaning Assignment System, Student acts as the core base class holding shared student information and status tracking, while Cleaner and Leader extend it to represent specific roles in the classroom cleaning process. A Leader assigns and manages CleaningTask items, inspects work, and evaluates Cleaner members through quality scores, time scores, and feedback, while Cleaner objects view and perform their assigned tasks, update their status, and provide self-ratings. Finally, Teacher aggregates the Student group to oversee overall cleanliness progress and records across the classroom.PSHS-DRC Area/Location: Classroom
