@@ -34,7 +34,15 @@ Your diagram should include:
 |  |  |
 |  |  |
 |  |  |
-| Teacher — Aggregation — Student | A Teacher oversees the Student objects in a section, using a hollow diamond because students exist independently of the teacher. |
+| Leader — Association — Cleaner | A Leader directly supervises, evaluates, and gives feedback to Cleaner members during cleaning duty. |
+| Leader — Association — CleaningTask | A Leader creates, assigns, and checks the completion status of CleaningTask items. |
+| Cleaner — Association — CleaningTask | A Cleaner is assigned to perform CleaningTask items and updates their completion status in the system. |
+
+
+
+
+
+
 
 
 
