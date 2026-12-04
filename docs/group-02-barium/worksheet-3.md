@@ -34,6 +34,10 @@ Your diagram should include:
 |  |  |
 |  |  |
 |  |  |
+| Teacher — Aggregation — Student | A Teacher oversees the Student objects in a section, using a hollow diamond because students exist independently of the teacher. |
+
+
+
 
 #### C. Overall Design Explanation
 
