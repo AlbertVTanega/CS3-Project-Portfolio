@@ -32,9 +32,9 @@ Your diagram should include:
 
 | Relationship | Explanation |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
+| Cleaner — Inheritance — Student | Cleaner is a specialized kind of Student. It inherits name, section, status, and updateStatus() while adding assignedTask and rateSelf(). |
+| Leader — Inheritance — Studen | Leader is also a specialized kind of Student. It inherits common student data and updateStatus() while adding leadership and evaluation methods (rateQuality(), rateTime(), giveFeedback()). |
+| Teacher — Aggregation — Student | A Teacher oversees the Student objects in a section, using a hollow diamond because students exist independently of the teacher. |
 | Leader — Association — Cleaner | A Leader directly supervises, evaluates, and gives feedback to Cleaner members during cleaning duty. |
 | Leader — Association — CleaningTask | A Leader creates, assigns, and checks the completion status of CleaningTask items. |
 | Cleaner — Association — CleaningTask | A Cleaner is assigned to perform CleaningTask items and updates their completion status in the system. |
