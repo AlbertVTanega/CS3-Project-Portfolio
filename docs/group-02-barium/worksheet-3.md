@@ -25,7 +25,8 @@ Your diagram should include:
 |Teacher|Represents the class adviser or supervising instructor for the classroom section.|Needed so the adviser can monitor overall cleaning completion, review records and ratings, and add remarks or approvals.|
 |Student|Represents a general student in the class, serving as the parent/base class for Cleaner and Leader. |Avoids duplicating common attributes (name, section, status) and behavior (updateStatus()) across different student roles|
 |Cleaner|Represents a regular student assigned to perform daily cleaning tasks and evaluate their own work|Needed to model standard students who complete chores, update their status, and submit self-ratings (rateSelf()).|
-|  |  |  |
+|Leader|Represents a student leader or class officer who assigns tasks, inspects work, and gives scores and feedback|Needed because leaders have extra responsibilities beyond a regular cleaner, such as assigning tasks, rating quality and time (rateQuality(), rateTime()), and writing feedback (giveFeedback()).| 
+|CleaningTask|Represents a specific classroom cleaning chore, including its assigned area, schedule date, and completion status|Needed to track individual assignments, link tasks to students, and record whether each task is finished or pending.|
 
 #### B. Explain Your Relationships
 
